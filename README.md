@@ -1,9 +1,21 @@
-# Azoth GlitchCam S3
+<p align="center">
+  <img src="docs/assets/banniere.svg" alt="GlitchCam — une caméra ESP32-S3 qui abîme ses photos exprès" width="100%">
+</p>
 
-Firmware PlatformIO pour construire une **GlitchCam embarquée** basée sur ESP32-S3, avec une base de code robuste, modulaire et documentée en français.
+# 📷 GlitchCam — une caméra qui abîme ses photos exprès
 
-## Description du projet
-Azoth GlitchCam S3 vise à capturer des images depuis une OV5640, à appliquer des traitements glitch créatifs, puis à sauvegarder les résultats sur microSD tout en gardant une interface tactile locale sur écran ST7796.
+La plupart des appareils photo se donnent beaucoup de mal pour faire des images parfaites. Celui-ci fait l'inverse : il prend la photo, puis il la **décale, la découpe, la mélange et la corrompt** en direct, avant de l'enregistrer sur la carte microSD. Les couleurs qui bavent et les lignes qui sautent, ici, ce n'est pas une panne : c'est le but.
+
+C'est une petite caméra faite main autour d'un **ESP32-S3**, avec un écran tactile et une molette.
+
+> 💡 Ce que j'en retiens pour le métier : quand la carte refuse de se laisser programmer, le message `No serial data received` ne veut **pas** dire que le code est faux. C'est souvent une broche (ici la GPIO46) tirée au mauvais moment au démarrage. Lire les messages d'erreur jusqu'au bout, toujours.
+
+## Ce qu'elle sait déjà faire
+
+- Aperçu en direct avec effets glitch : décalage des couleurs (RGB shift), corruption d'octets, tri de lignes, miroirs par bandes, solarisation, bruit, image déchirée.
+- Photo enregistrée en JPEG sur microSD.
+- Réglages du capteur en direct : luminosité, contraste, saturation, balance des blancs.
+- Pilotage au doigt (écran tactile) et à la molette.
 
 ## Matériel visé
 - ESP32-S3 WROOM Cam
